@@ -1,0 +1,1 @@
+{"gemini":{"api_key":"","endpoint":"https://generativelanguage.googleapis.com/v1beta","model":"gemini-3.8-flash","pro_model":"gemini-3-pro"},"history_limit":20,"temperature":0.7,"timeout":60,"version":"1.0.0"}
