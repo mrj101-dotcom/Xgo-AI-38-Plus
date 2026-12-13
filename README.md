@@ -1,6 +1,6 @@
-# Garland AI 3.8 Plus — Premium AI Assistant Starter
+# Xgo AI 3.8 Plus — Premium AI Assistant Starter
 
-**By Joel Garland — Garland AI**
+**By Joel Garland — Xgo AI**
 **Price: US$99, one-off. Version 1.0.0.**
 **Included:** `garland-38-plus.py` + `README.md` + `API.md` + `GEMINI.md` + `config.example.json`
 

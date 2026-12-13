@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Garland AI 3.8 Plus — Premium AI Assistant Starter
+Xgo AI 3.8 Plus — Premium AI Assistant Starter
 ====================================================
 A premium personal AI assistant template, built on Google
 Gemini 3.8 Flash.
@@ -70,7 +70,7 @@ GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta"
 # Canned replies — offline mode only, no network at all, instant.
 DEMO_REPLIES = {
     "hello": (
-        "Hello! I'm Garland AI 3.8 Plus, running in offline demo mode — "
+        "Hello! I'm Xgo AI 3.8 Plus, running in offline demo mode — "
         "no model is connected, so I'm using built-in replies. Try asking "
         "me to help plan your day, draft a short message, or make a list. "
         "Connect Gemini 3.8 Flash with your own key to switch on live answers."
@@ -264,7 +264,7 @@ def gemini_reply(user_text, history, model, api_key, temperature=0.7, timeout=60
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Garland AI 3.8 Plus — premium assistant starter on Gemini 3.8 Flash (offline demo mode by default)."
+        description="Xgo AI 3.8 Plus — premium assistant starter on Gemini 3.8 Flash (offline demo mode by default)."
     )
     parser.add_argument("--version", action="version", version="%(prog)s " + VERSION)
     parser.add_argument("--config", default="config.json",
@@ -351,10 +351,10 @@ def main():
 
     if args.gemini:
         mode = "gemini"
-        print(f"Garland AI 3.8 Plus — LIVE mode, Google Gemini, model '{model}' (your own key)")
+        print(f"Xgo AI 3.8 Plus — LIVE mode, Google Gemini, model '{model}' (your own key)")
     else:
         mode = "demo"
-        print("Garland AI 3.8 Plus — offline demo mode (no model connected)")
+        print("Xgo AI 3.8 Plus — offline demo mode (no model connected)")
         print("Tip: run with --gemini for live Gemini 3.8 Flash answers")
         print("with your own key from Google AI Studio. See GEMINI.md.")
     print(f"Settings: temperature {temperature}, history limit {history_limit}, "
@@ -373,7 +373,7 @@ def main():
         print(f"File: {args.file}")
         print(f"You: {question}\n")
         if mode == "demo":
-            print(f"Garland AI 3.8 Plus: {demo_file_summary(args.file, file_text, question)}\n")
+            print(f"Xgo AI 3.8 Plus: {demo_file_summary(args.file, file_text, question)}\n")
             return 0
         prompt = f"{question}\n\n--- File contents ---\n{file_text}"
         reply, error = gemini_reply(prompt, history, model, gemini_api_key,
@@ -381,7 +381,7 @@ def main():
         if error:
             print(f"[Error] {error}\n")
             return 1
-        print(f"Garland AI 3.8 Plus: {reply}\n")
+        print(f"Xgo AI 3.8 Plus: {reply}\n")
         return 0
 
     if args.demo or args.message is not None:
@@ -393,10 +393,10 @@ def main():
             print(f"You: {text}")
             if mode == "demo" and args.quad:
                 reply = demo_quad_reply(text)
-                print(f"\nGarland AI 3.8 Plus: {reply}\n")
+                print(f"\nXgo AI 3.8 Plus: {reply}\n")
             elif mode == "demo":
                 reply = demo_reply(text, history)
-                print(f"\nGarland AI 3.8 Plus: {reply}\n")
+                print(f"\nXgo AI 3.8 Plus: {reply}\n")
             else:
                 if args.quad:
                     print("Quad note: live mode is ONE model call, not 4. "
@@ -404,7 +404,7 @@ def main():
                           "that needs 4x the compute.")
                 reply, error = gemini_reply(text, history, model, gemini_api_key,
                                             temperature, timeout)
-                print(f"\n[Error] {error}\n" if error else f"\nGarland AI 3.8 Plus: {reply}\n")
+                print(f"\n[Error] {error}\n" if error else f"\nXgo AI 3.8 Plus: {reply}\n")
                 if error:
                     continue
             history.append({"role": "user", "content": text})
@@ -439,7 +439,7 @@ def main():
         if mode == "demo":
             reply = (demo_quad_reply(user_text) if args.quad
                      else demo_reply(user_text, history))
-            print(f"\nGarland AI 3.8 Plus: {reply}\n")
+            print(f"\nXgo AI 3.8 Plus: {reply}\n")
         else:
             if args.quad:
                 print("Quad note: live mode is ONE model call, not 4.")
@@ -448,7 +448,7 @@ def main():
             if error:
                 print(f"\n[Error] {error}\n")
                 continue
-            print(f"\nGarland AI 3.8 Plus: {reply}\n")
+            print(f"\nXgo AI 3.8 Plus: {reply}\n")
 
         history.append({"role": "user", "content": user_text})
         history.append({"role": "assistant", "content": reply})
