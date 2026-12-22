@@ -2,7 +2,7 @@
 
 **By Joel Garland — Xgo AI**
 **Price: US$99, one-off. Version 1.0.0.**
-**Included:** `garland-38-plus.py` + `README.md` + `API.md` + `GEMINI.md` + `config.example.json`
+**Included:** `xgo-38-plus.py` + `README.md` + `API.md` + `GEMINI.md` + `config.example.json`
 
 ## What it is
 
@@ -13,27 +13,27 @@ It runs in two modes:
    The banner says "offline demo mode" so nobody is misled. Replies are
    instant. Try it with no account and no key:
    ```bash
-   python3 garland-38-plus.py
-   python3 garland-38-plus.py --demo
+   python3 xgo-38-plus.py
+   python3 xgo-38-plus.py --demo
    ```
 2. **Live mode — Gemini 3.8 Flash (hosted)**, with YOUR key from
    Google AI Studio:
    ```bash
    export GEMINI_API_KEY="your-own-key"
-   python3 garland-38-plus.py --gemini
-   python3 garland-38-plus.py --gemini --model gemini-3.8-flash
-   python3 garland-38-plus.py --gemini --model gemini-3-pro
+   python3 xgo-38-plus.py --gemini
+   python3 xgo-38-plus.py --gemini --model gemini-3.8-flash
+   python3 xgo-38-plus.py --gemini --model gemini-3-pro
    ```
 
 ## Try it
 
 ```bash
-python3 garland-38-plus.py --demo
-python3 garland-38-plus.py --version
-python3 garland-38-plus.py --help
-python3 garland-38-plus.py --message "hello" --quad
-python3 garland-38-plus.py --file notes.txt
-python3 garland-38-plus.py --gemini --message "explain this simply"
+python3 xgo-38-plus.py --demo
+python3 xgo-38-plus.py --version
+python3 xgo-38-plus.py --help
+python3 xgo-38-plus.py --message "hello" --quad
+python3 xgo-38-plus.py --file notes.txt
+python3 xgo-38-plus.py --gemini --message "explain this simply"
 ```
 
 ## Features
